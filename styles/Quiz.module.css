@@ -1,0 +1,311 @@
+.container {
+  min-height: 100vh;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.content {
+  width: 100%;
+  max-width: 100%;
+}
+
+.loading {
+  text-align: center;
+  color: white;
+  font-size: 1rem;
+  padding: 2rem;
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.backLink {
+  color: white;
+  text-decoration: none;
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+  display: inline-block;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+
+.backLink:hover {
+  opacity: 1;
+}
+
+.topicTitle {
+  color: white;
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.progress {
+  color: white;
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.questionCard {
+  background: white;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.questionNumber {
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.75rem;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.questionText {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  font-size: 0.875rem;
+  color: #333;
+  min-height: 52px;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.option:hover:not(:disabled) {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.option.selected {
+  border-color: #667eea;
+  background: #f0f2ff;
+}
+
+.option.correct {
+  border-color: #10b981;
+  background: #d1fae5;
+}
+
+.option.incorrect {
+  border-color: #ef4444;
+  background: #fee2e2;
+}
+
+.option:disabled {
+  cursor: not-allowed;
+}
+
+.optionLabel {
+  font-weight: 600;
+  margin-right: 0.75rem;
+  color: #667eea;
+  min-width: 24px;
+}
+
+.optionText {
+  flex: 1;
+  line-height: 1.5;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.explanation {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.explanationTitle {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+  color: #333;
+}
+
+.explanationText {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.8125rem;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.referenceLinkContainer {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.referenceLink {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  transition: color 0.2s;
+}
+
+.referenceLink:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.multipleAnswers {
+  color: #059669;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.selectedInfo {
+  color: #ef4444;
+  font-weight: normal;
+}
+
+.correctMark {
+  margin-left: auto;
+  color: #10b981;
+  font-weight: bold;
+  font-size: 0.875rem;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.prevButton,
+.submitButton,
+.nextButton {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-height: 48px;
+}
+
+.prevButton {
+  background: #f3f4f6;
+  color: #666;
+}
+
+.prevButton:hover:not(:disabled) {
+  background: #e5e7eb;
+}
+
+.prevButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.submitButton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.submitButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.nextButton {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+}
+
+.nextButton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+}
+
+.backButton {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background: white;
+  color: #667eea;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.backButton:hover {
+  background: #f8f9ff;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 2rem;
+  }
+
+  .content {
+    max-width: 900px;
+  }
+
+  .questionCard {
+    padding: 2rem;
+  }
+
+  .questionText {
+    font-size: 1.15rem;
+  }
+
+  .topicTitle {
+    font-size: 2rem;
+  }
+
+  .option {
+    font-size: 0.9rem;
+  }
+
+  .controls {
+    flex-direction: row;
+  }
+
+  .prevButton,
+  .submitButton,
+  .nextButton {
+    flex: 1;
+    width: auto;
+  }
+}
+
